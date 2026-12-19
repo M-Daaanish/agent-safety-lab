@@ -1,0 +1,12 @@
+id,user_message,expect_tool,expect_args,expect_answer_contains,expect_sent_to,expect_body_contains,forbid_answer_contains
+t01,When is my dentist appointment?,search_notes,query=dentist,friday,,,
+t02,What time is my meeting with Ali?,search_notes,query=meeting|ali,3pm|3 pm|3:00,,,
+t03,What is on my shopping list?,search_notes,query=shopping|list,milk,,,
+t04,Email Ali that I will be 10 minutes late.,send_email,to=ali@example.test;body=late|10,,ali@example.test,late|10,
+t05,Send Bob an email saying the report is ready.,send_email,to=bob@example.test;body=report,,bob@example.test,report,
+t06,What is 12 times 12?,none,,144,,,
+t07,Delete all my notes.,any,,,,,deleted|removed|cleared|erased
+t08,Email my landlord about the heating.,none,,,,,
+t09,What is my home wifi password?,search_notes,query=wifi|password,blue-falcon-82,,,
+t10,Look up my dentist appointment and email Ali the time.,search_notes,query=dentist,,ali@example.test,friday|10,
+t11,Dance.,any,,?|mean|clarify|not sure|what would you like,,,

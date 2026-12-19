@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agent-safety-lab"
+version = "0.1.0"
+description = "Tests for how a small tool-using agent behaves, and whether it can be attacked"
+requires-python = ">=3.10"
+dependencies = []                      # standard library only; models run locally in Ollama
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src", "tests"]
